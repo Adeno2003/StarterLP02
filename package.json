@@ -1,0 +1,16 @@
+{
+  "name": "starterlp02",
+  "version": "1.0.0",
+  "description": "- Static testing - Manual code reviews - Automated static analysis with `ESLint`",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.75.0"
+  }
+}
